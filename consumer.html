@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consumer Portal | E-Waste Facility Locator</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      background: #f5fdf7;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .page-header {
+      background: #006400;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .form-section {
+      padding: 40px; /* increased padding for better spacing */
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-top: 20px;
+    }
+    .form-section h4 {
+      margin-bottom: 25px; /* added space below heading */
+    }
+    .search-section {
+      margin: 50px auto; /* more spacing from login block */
+      padding: 30px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .results {
+      margin-top: 30px;
+    }
+    .facility-card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 15px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .facility-card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 6px 15px rgba(0,128,0,0.3);
+    }
+    #map {
+      height: 300px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="page-header">
+    <h2><i class="fa-solid fa-user"></i> Consumer Portal</h2>
+    <p>Find nearby e-waste recycling facilities and dispose responsibly</p>
+  </div>
+
+  <div class="container my-5">
+    <!-- Login/Register Section -->
+    <div class="row">
+      <div class="col-md-6 mx-auto">
+        <div class="form-section">
+          <h4><i class="fa-solid fa-right-to-bracket"></i> Login / Register</h4>
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Email address</label>
+              <input type="email" class="form-control" placeholder="Enter your email">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input type="password" class="form-control" placeholder="Enter password">
+            </div>
+            <button type="submit" class="btn btn-success w-100">Login</button>
+<p class="text-center text-gray-600 mt-6">
+  New user? 
+  <a href="customer-register.html" class="text-green-600 font-bold hover:underline">Register</a>
+</p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Search Section -->
+    <div class="search-section">
+      <h4><i class="fa-solid fa-magnifying-glass-location"></i> Search Facilities</h4>
+      <input type="text" class="form-control w-50 mx-auto" placeholder="Enter city or postal code">
+      <button class="btn btn-success mt-3">Search</button>
+    </div>
+
+    <!-- Results Section -->
+    <div class="results">
+      <h5>Nearby Facilities:</h5>
+      <div class="facility-card">
+        <h6><i class="fa-solid fa-building"></i> GreenTech Recycling Center</h6>
+        <p><b>Address:</b> 123 Eco Street, Hyderabad</p>
+        <p><b>Contact:</b> +91 98765 43210</p>
+        <p><b>Accepted:</b> Laptops, Mobiles, Printers</p>
+        <a href="https://maps.google.com" target="_blank" class="btn btn-outline-success btn-sm">Get Directions</a>
+      </div>
+
+      <div class="facility-card">
+        <h6><i class="fa-solid fa-building"></i> Recycle Hub Pvt Ltd</h6>
+        <p><b>Address:</b> 45 Green Avenue, Secunderabad</p>
+        <p><b>Contact:</b> +91 91234 56789</p>
+        <p><b>Accepted:</b> TVs, Batteries, Household Appliances</p>
+        <a href="https://maps.google.com" target="_blank" class="btn btn-outline-success btn-sm">Get Directions</a>
+      </div>
+    </div>
+
+    <!-- Map Section -->
+    <div id="map" class="bg-light text-center">
+      <p class="p-5 text-muted">Google Map will appear here</p>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
